@@ -1,0 +1,2310 @@
+[
+  {
+    "name": "Aussprache-Basis",
+    "lessons": [
+      {
+        "title": "Die vier Töne",
+        "note": "Pinyin zeigt die Aussprache. Lies die Linie über dem Vokal wie eine Melodie. Bei „ba“ bleiben die Laute gleich, nur die Tonhöhe ändert die Bedeutung. Der neutrale Ton hat kein Zeichen.",
+        "entries": [
+          {
+            "zh": "八",
+            "py": "bā",
+            "de": "acht",
+            "tip": "1 · hoch und gleichmäßig halten.",
+            "tone": 1
+          },
+          {
+            "zh": "拔",
+            "py": "bá",
+            "de": "herausziehen",
+            "tip": "2 · von der Mitte nach oben gleiten.",
+            "tone": 2
+          },
+          {
+            "zh": "把",
+            "py": "bǎ",
+            "de": "Griff",
+            "tip": "3 · tief sinken, allein wieder ansteigen. Im Satz bleibt der Ton oft tief.",
+            "tone": 3
+          },
+          {
+            "zh": "坝",
+            "py": "bà",
+            "de": "Damm",
+            "tip": "4 · kurz und kräftig nach unten.",
+            "tone": 4
+          },
+          {
+            "zh": "好的",
+            "py": "hǎo de",
+            "de": "In Ordnung.",
+            "tip": "Das de klingt kurz und leicht. Es hat den neutralen Ton."
+          }
+        ]
+      },
+      {
+        "title": "Zunge und Luft",
+        "note": "Für zh, ch und sh hebst du die Zungenspitze leicht hinter den Zahndamm. Bei z und c bleibt sie weiter vorn. Halte die Hand vor den Mund und spüre den Luftstoß.",
+        "entries": [
+          {
+            "zh": "站",
+            "py": "zhàn",
+            "de": "Haltestelle",
+            "tip": "zh klingt ähnlich wie „dsch“, ohne starken Luftstoß."
+          },
+          {
+            "zh": "车",
+            "py": "chē",
+            "de": "Fahrzeug",
+            "tip": "ch klingt wie „tsch“ mit kräftigem Luftstoß."
+          },
+          {
+            "zh": "少",
+            "py": "shǎo",
+            "de": "wenig",
+            "tip": "sh ähnelt „sch“, die Zungenspitze liegt weiter hinten."
+          },
+          {
+            "zh": "层",
+            "py": "céng",
+            "de": "Etage",
+            "tip": "c wie „z“ in Zeit, mit viel Luft."
+          },
+          {
+            "zh": "走",
+            "py": "zǒu",
+            "de": "gehen",
+            "tip": "z wie ein kurzes „ts“ mit wenig Luft."
+          }
+        ]
+      },
+      {
+        "title": "Feine Unterschiede",
+        "note": "Für j, q und x liegt die Zungenspitze an den unteren Schneidezähnen. Hebe den Zungenrücken zum harten Gaumen. Nach j, q und x schreibt man ü als u.",
+        "entries": [
+          {
+            "zh": "鸡",
+            "py": "jī",
+            "de": "Huhn",
+            "tip": "j wie ein weiches „dsch“ mit wenig Luft."
+          },
+          {
+            "zh": "七",
+            "py": "qī",
+            "de": "sieben",
+            "tip": "q ähnelt „tsch“ mit Luftstoß. Die Zunge bleibt vorn."
+          },
+          {
+            "zh": "西",
+            "py": "xī",
+            "de": "Westen",
+            "tip": "x liegt zwischen „sch“ und dem ch in „ich“."
+          },
+          {
+            "zh": "绿",
+            "py": "lǜ",
+            "de": "grün",
+            "tip": "ü wie in „früh“. Runde die Lippen wie für u und sage i."
+          },
+          {
+            "zh": "东",
+            "py": "dōng",
+            "de": "Osten",
+            "tip": "-ng wie in „lang“. Sprich am Ende kein eigenes g."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Überleben",
+    "lessons": [
+      {
+        "title": "Höflich anfangen",
+        "note": "Vor einem weiteren dritten Ton klingt der erste wie Ton 2. Nǐ hǎo hörst du deshalb als ní hǎo. Die Schreibweise behält beide dritten Töne.",
+        "entries": [
+          {
+            "zh": "你好！",
+            "py": "nǐ hǎo",
+            "de": "Hallo!"
+          },
+          {
+            "zh": "谢谢！",
+            "py": "xièxie",
+            "de": "Danke!"
+          },
+          {
+            "zh": "请进。",
+            "py": "qǐng jìn",
+            "de": "Bitte komm rein.",
+            "tip": "请 macht eine Bitte höflich.",
+            "tiles": [
+              "请",
+              "进"
+            ]
+          },
+          {
+            "zh": "不客气。",
+            "py": "bú kèqi",
+            "de": "Gern geschehen.",
+            "tiles": [
+              "不",
+              "客气"
+            ]
+          },
+          {
+            "zh": "不好意思。",
+            "py": "bù hǎoyìsi",
+            "de": "Entschuldigung.",
+            "tip": "Wenn du jemanden ansprichst oder störst."
+          }
+        ]
+      },
+      {
+        "title": "Ja oder nein?",
+        "note": "Man antwortet oft mit dem Verb der Frage. Vor Ton 4 wird 不 zu bú, sonst bleibt es meist bù.",
+        "entries": [
+          {
+            "zh": "是的。",
+            "py": "shì de",
+            "de": "Ja, das stimmt.",
+            "tiles": [
+              "是",
+              "的"
+            ]
+          },
+          {
+            "zh": "不是。",
+            "py": "bú shì",
+            "de": "Nein, das stimmt nicht.",
+            "tiles": [
+              "不",
+              "是"
+            ]
+          },
+          {
+            "zh": "可以。",
+            "py": "kěyǐ",
+            "de": "Ja, das geht."
+          },
+          {
+            "zh": "不可以。",
+            "py": "bù kěyǐ",
+            "de": "Das geht nicht.",
+            "tiles": [
+              "不",
+              "可以"
+            ]
+          },
+          {
+            "zh": "不用了，谢谢。",
+            "py": "bú yòng le, xièxie",
+            "de": "Nein danke, nicht nötig.",
+            "tiles": [
+              "不",
+              "用",
+              "了，谢谢"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Wenn Worte fehlen",
+        "note": "Zeig bei Bedarf auf den Text. 请问 ist ein höflicher Einstieg für eine Frage.",
+        "entries": [
+          {
+            "zh": "我听不懂。",
+            "py": "wǒ tīng bu dǒng",
+            "de": "Ich verstehe nicht.",
+            "tip": "Im Ausdruck 听不懂 klingt 不 meist unbetont.",
+            "tiles": [
+              "我",
+              "听不懂"
+            ]
+          },
+          {
+            "zh": "请说慢一点。",
+            "py": "qǐng shuō màn yìdiǎn",
+            "de": "Bitte sprich langsamer.",
+            "tiles": [
+              "请",
+              "说",
+              "慢一点"
+            ]
+          },
+          {
+            "zh": "你会说英文吗？",
+            "py": "nǐ huì shuō Yīngwén ma",
+            "de": "Sprichst du Englisch?",
+            "tiles": [
+              "你",
+              "会",
+              "说",
+              "英文",
+              "吗"
+            ]
+          },
+          {
+            "zh": "我是德国人。",
+            "py": "wǒ shì Déguó rén",
+            "de": "Ich bin Deutscher.",
+            "tiles": [
+              "我",
+              "是",
+              "德国人"
+            ]
+          },
+          {
+            "zh": "请再说一遍。",
+            "py": "qǐng zài shuō yí biàn",
+            "de": "Bitte sag das noch einmal.",
+            "tiles": [
+              "请",
+              "再说",
+              "一遍"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Zahlen und Geld",
+    "lessons": [
+      {
+        "title": "Null bis zehn",
+        "note": "Zähle laut mit. Die Ziffer 1 liest du einzeln als yī. Bei 2 verwendest du beim Zählen èr, vor Zählwörtern meist liǎng.",
+        "entries": [
+          {
+            "zh": "零",
+            "py": "líng",
+            "de": "0",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "一",
+            "py": "yī",
+            "de": "1",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "二",
+            "py": "èr",
+            "de": "2",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "三",
+            "py": "sān",
+            "de": "3",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "四",
+            "py": "sì",
+            "de": "4",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "五",
+            "py": "wǔ",
+            "de": "5",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "六",
+            "py": "liù",
+            "de": "6",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "七、八、九",
+            "py": "qī, bā, jiǔ",
+            "de": "7, 8, 9",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "十",
+            "py": "shí",
+            "de": "10",
+            "cat": "Bezahlen"
+          }
+        ]
+      },
+      {
+        "title": "Bis tausend",
+        "note": "11 ist zehn plus eins, 20 ist zwei mal zehn. Für 21 hängst du eins an. Vor Ton 1, 2 oder 3 wird 一 zu yì, vor Ton 4 zu yí. Als letzte Ziffer bleibt es yī.",
+        "entries": [
+          {
+            "zh": "十一",
+            "py": "shíyī",
+            "de": "11",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "二十",
+            "py": "èrshí",
+            "de": "20",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "二十一",
+            "py": "èrshíyī",
+            "de": "21",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "九十九",
+            "py": "jiǔshíjiǔ",
+            "de": "99",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "一百",
+            "py": "yìbǎi",
+            "de": "100",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "一百零五",
+            "py": "yìbǎi líng wǔ",
+            "de": "105",
+            "tip": "零 steht für die fehlenden Zehner.",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "两百三十",
+            "py": "liǎngbǎi sānshí",
+            "de": "230",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "一千",
+            "py": "yìqiān",
+            "de": "1000",
+            "cat": "Bezahlen"
+          }
+        ]
+      },
+      {
+        "title": "Preise verstehen",
+        "note": "元 ist die Währungseinheit Yuan. Im Gespräch hörst du oft 块. Ein halber Yuan sind fünf 毛.",
+        "entries": [
+          {
+            "zh": "这个多少钱？",
+            "py": "zhège duōshao qián",
+            "de": "Wie viel kostet das?",
+            "tiles": [
+              "这个",
+              "多少",
+              "钱"
+            ],
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "十二块五。",
+            "py": "shí'èr kuài wǔ",
+            "de": "12,50 Yuan",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "三十五元。",
+            "py": "sānshíwǔ yuán",
+            "de": "35 Yuan",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "八十块。",
+            "py": "bāshí kuài",
+            "de": "80 Yuan",
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "一百二十八元。",
+            "py": "yìbǎi èrshíbā yuán",
+            "de": "128 Yuan",
+            "cat": "Bezahlen"
+          }
+        ]
+      },
+      {
+        "title": "An der Kasse",
+        "note": "扫码 bedeutet, den QR-Code zu scannen. Zeig auf dein Handy, wenn du nach dem Bezahlen fragst.",
+        "entries": [
+          {
+            "zh": "太贵了。",
+            "py": "tài guì le",
+            "de": "Das ist zu teuer.",
+            "tiles": [
+              "太",
+              "贵",
+              "了"
+            ],
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "能便宜一点吗？",
+            "py": "néng piányi yìdiǎn ma",
+            "de": "Geht es etwas günstiger?",
+            "tiles": [
+              "能",
+              "便宜",
+              "一点",
+              "吗"
+            ],
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "我用支付宝付。",
+            "py": "wǒ yòng Zhīfùbǎo fù",
+            "de": "Ich zahle mit Alipay.",
+            "tiles": [
+              "我",
+              "用",
+              "支付宝",
+              "付"
+            ],
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "我用微信付。",
+            "py": "wǒ yòng Wēixìn fù",
+            "de": "Ich zahle mit WeChat.",
+            "tiles": [
+              "我",
+              "用",
+              "微信",
+              "付"
+            ],
+            "cat": "Bezahlen"
+          },
+          {
+            "zh": "我扫你吗？",
+            "py": "wǒ sǎo nǐ ma",
+            "de": "Soll ich deinen Code scannen?",
+            "tiles": [
+              "我",
+              "扫",
+              "你",
+              "吗"
+            ],
+            "cat": "Bezahlen"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Restaurant",
+    "lessons": [
+      {
+        "title": "Für zwei bestellen",
+        "note": "Sag bei der Ankunft 两位 und zeige zwei Finger. 这个 passt zu einem Foto auf der Karte.",
+        "entries": [
+          {
+            "zh": "我们两位。",
+            "py": "wǒmen liǎng wèi",
+            "de": "Einen Tisch für zwei, bitte.",
+            "tiles": [
+              "我们",
+              "两位"
+            ],
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "请给我菜单。",
+            "py": "qǐng gěi wǒ càidān",
+            "de": "Die Speisekarte, bitte.",
+            "tiles": [
+              "请",
+              "给我",
+              "菜单"
+            ],
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "我要这个。",
+            "py": "wǒ yào zhège",
+            "de": "Das hier, bitte.",
+            "tiles": [
+              "我",
+              "要",
+              "这个"
+            ],
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "请给我们两杯水。",
+            "py": "qǐng gěi wǒmen liǎng bēi shuǐ",
+            "de": "Zwei Gläser Wasser, bitte.",
+            "tiles": [
+              "请",
+              "给我们",
+              "两杯",
+              "水"
+            ],
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "来一壶茶。",
+            "py": "lái yì hú chá",
+            "de": "Eine Kanne Tee, bitte.",
+            "tiles": [
+              "来",
+              "一壶",
+              "茶"
+            ],
+            "cat": "Restaurant"
+          }
+        ]
+      },
+      {
+        "title": "Schärfe und Zutaten",
+        "note": "微辣 bedeutet leicht scharf. In Chengdu und Chongqing kann auch das kräftig sein. Zeig für jedes Gericht einzeln, wie ihr es möchtet.",
+        "entries": [
+          {
+            "zh": "请一点辣都不要放。",
+            "py": "qǐng yìdiǎn là dōu bú yào fàng",
+            "de": "Bitte überhaupt nicht scharf.",
+            "pin": 1,
+            "tiles": [
+              "请",
+              "一点辣",
+              "都",
+              "不要放"
+            ],
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "请不要放牛奶、奶油和黄油。",
+            "py": "qǐng bú yào fàng niúnǎi, nǎiyóu hé huángyóu",
+            "de": "Bitte ohne Milch, Sahne und Butter.",
+            "pin": 2,
+            "tiles": [
+              "请",
+              "不要放",
+              "牛奶、奶油和黄油"
+            ],
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "我要微辣的。",
+            "py": "wǒ yào wēilà de",
+            "de": "Für mich bitte leicht scharf.",
+            "tiles": [
+              "我",
+              "要",
+              "微辣",
+              "的"
+            ],
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "请不要放香菜。",
+            "py": "qǐng bú yào fàng xiāngcài",
+            "de": "Bitte keinen Koriander.",
+            "tiles": [
+              "请",
+              "不要放",
+              "香菜"
+            ],
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "这个辣吗？",
+            "py": "zhège là ma",
+            "de": "Ist das scharf?",
+            "tiles": [
+              "这个",
+              "辣",
+              "吗"
+            ],
+            "cat": "Restaurant"
+          }
+        ]
+      },
+      {
+        "title": "Teigtaschen und Reis",
+        "note": "Zeige beim Bestellen auf das Gericht. 来一份 bedeutet „eine Portion, bitte“.",
+        "entries": [
+          {
+            "zh": "小笼包",
+            "py": "xiǎolóngbāo",
+            "de": "Kleine gedämpfte Teigtaschen mit Brühe",
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "饺子",
+            "py": "jiǎozi",
+            "de": "Gefüllte Teigtaschen",
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "包子",
+            "py": "bāozi",
+            "de": "Gefüllte Dampfbrötchen",
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "面条",
+            "py": "miàntiáo",
+            "de": "Nudeln",
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "炒饭",
+            "py": "chǎofàn",
+            "de": "Gebratener Reis",
+            "cat": "Restaurant"
+          }
+        ]
+      },
+      {
+        "title": "Hotpot zu zweit",
+        "note": "Beim geteilten Topf könnt ihr zwei Brühen wählen. Fragt auch bei Tomaten- und Pilzbrühe, ob Chili drin ist.",
+        "entries": [
+          {
+            "zh": "火锅",
+            "py": "huǒguō",
+            "de": "Hotpot",
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "鸳鸯锅",
+            "py": "yuānyāngguō",
+            "de": "Geteilter Topf mit zwei Brühen",
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "清汤锅",
+            "py": "qīngtāngguō",
+            "de": "Hotpot mit klarer Brühe",
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "番茄锅",
+            "py": "fānqiéguō",
+            "de": "Hotpot mit Tomatenbrühe",
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "菌汤锅",
+            "py": "jūntāngguō",
+            "de": "Hotpot mit Pilzbrühe",
+            "cat": "Restaurant"
+          }
+        ]
+      },
+      {
+        "title": "Spezialitäten und Rechnung",
+        "note": "Wenn du Reste mitnehmen möchtest, sag 打包. Beim Bezahlen im Restaurant reicht oft 买单.",
+        "entries": [
+          {
+            "zh": "北京烤鸭",
+            "py": "Běijīng kǎoyā",
+            "de": "Pekingente",
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "宫保鸡丁",
+            "py": "gōngbǎo jīdīng",
+            "de": "Kung-Pao-Huhn",
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "真好吃！",
+            "py": "zhēn hǎochī",
+            "de": "Das ist lecker!",
+            "tiles": [
+              "真",
+              "好吃"
+            ],
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "请帮我打包。",
+            "py": "qǐng bāng wǒ dǎbāo",
+            "de": "Bitte zum Mitnehmen einpacken.",
+            "tiles": [
+              "请",
+              "帮我",
+              "打包"
+            ],
+            "cat": "Restaurant"
+          },
+          {
+            "zh": "麻烦买单。",
+            "py": "máfan mǎidān",
+            "de": "Die Rechnung, bitte.",
+            "tiles": [
+              "麻烦",
+              "买单"
+            ],
+            "cat": "Restaurant"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Café und Snacks",
+    "lessons": [
+      {
+        "title": "Getränke bestellen",
+        "note": "杯 ist das Zählwort für einen Becher oder eine Tasse. Nach dem Getränk kannst du Größe und Temperatur ergänzen.",
+        "entries": [
+          {
+            "zh": "来一杯咖啡。",
+            "py": "lái yì bēi kāfēi",
+            "de": "Einen Kaffee, bitte.",
+            "tiles": [
+              "来",
+              "一杯",
+              "咖啡"
+            ],
+            "cat": "Café"
+          },
+          {
+            "zh": "我要一杯茶。",
+            "py": "wǒ yào yì bēi chá",
+            "de": "Eine Tasse Tee, bitte.",
+            "tiles": [
+              "我",
+              "要",
+              "一杯",
+              "茶"
+            ],
+            "cat": "Café"
+          },
+          {
+            "zh": "奶茶",
+            "py": "nǎichá",
+            "de": "Milchtee",
+            "cat": "Café"
+          },
+          {
+            "zh": "请换成燕麦奶。",
+            "py": "qǐng huànchéng yànmàinǎi",
+            "de": "Bitte mit Hafermilch.",
+            "tiles": [
+              "请",
+              "换成",
+              "燕麦奶"
+            ],
+            "cat": "Café"
+          },
+          {
+            "zh": "有豆浆吗？",
+            "py": "yǒu dòujiāng ma",
+            "de": "Habt ihr Sojamilch?",
+            "tiles": [
+              "有",
+              "豆浆",
+              "吗"
+            ],
+            "cat": "Café"
+          }
+        ]
+      },
+      {
+        "title": "Größe und Temperatur",
+        "note": "大 und 小 stehen hier direkt vor 杯. 去冰 bedeutet ohne Eiswürfel, das Getränk kann trotzdem kalt sein.",
+        "entries": [
+          {
+            "zh": "要大杯的。",
+            "py": "yào dà bēi de",
+            "de": "Einen großen Becher, bitte.",
+            "tiles": [
+              "要",
+              "大杯",
+              "的"
+            ],
+            "cat": "Café"
+          },
+          {
+            "zh": "要小杯的。",
+            "py": "yào xiǎo bēi de",
+            "de": "Einen kleinen Becher, bitte.",
+            "tiles": [
+              "要",
+              "小杯",
+              "的"
+            ],
+            "cat": "Café"
+          },
+          {
+            "zh": "我要热的。",
+            "py": "wǒ yào rè de",
+            "de": "Für mich heiß, bitte.",
+            "tiles": [
+              "我",
+              "要",
+              "热的"
+            ],
+            "cat": "Café"
+          },
+          {
+            "zh": "我要冰的。",
+            "py": "wǒ yào bīng de",
+            "de": "Für mich kalt, bitte.",
+            "tiles": [
+              "我",
+              "要",
+              "冰的"
+            ],
+            "cat": "Café"
+          },
+          {
+            "zh": "请去冰。",
+            "py": "qǐng qù bīng",
+            "de": "Bitte ohne Eiswürfel.",
+            "tiles": [
+              "请",
+              "去冰"
+            ],
+            "cat": "Café"
+          }
+        ]
+      },
+      {
+        "title": "Zucker und Snacks",
+        "note": "Wenn du keinen zusätzlichen Zucker möchtest, sag 不加糖. Frag bei fertigen Snacks nach den Zutaten.",
+        "entries": [
+          {
+            "zh": "请不要加糖。",
+            "py": "qǐng bú yào jiā táng",
+            "de": "Bitte keinen Zucker dazu.",
+            "tiles": [
+              "请",
+              "不要加",
+              "糖"
+            ],
+            "cat": "Café"
+          },
+          {
+            "zh": "少糖。",
+            "py": "shǎo táng",
+            "de": "Wenig Zucker, bitte.",
+            "cat": "Café"
+          },
+          {
+            "zh": "这个甜吗？",
+            "py": "zhège tián ma",
+            "de": "Ist das süß?",
+            "tiles": [
+              "这个",
+              "甜",
+              "吗"
+            ],
+            "cat": "Café"
+          },
+          {
+            "zh": "这里面有牛奶吗？",
+            "py": "zhè lǐmiàn yǒu niúnǎi ma",
+            "de": "Ist da Milch drin?",
+            "tiles": [
+              "这里面",
+              "有",
+              "牛奶",
+              "吗"
+            ],
+            "cat": "Café"
+          },
+          {
+            "zh": "来两个蛋挞。",
+            "py": "lái liǎng ge dàntà",
+            "de": "Zwei Eierküchlein, bitte.",
+            "tiles": [
+              "来",
+              "两个",
+              "蛋挞"
+            ],
+            "cat": "Café"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Toilette und Wegfinden",
+    "lessons": [
+      {
+        "title": "Wo ist das?",
+        "note": "Setz den gesuchten Ort vor 在哪儿. 洗手间 ist eine höfliche Bezeichnung für die Toilette.",
+        "entries": [
+          {
+            "zh": "请问，洗手间在哪儿？",
+            "py": "qǐngwèn, xǐshǒujiān zài nǎr",
+            "de": "Wo ist die Toilette?",
+            "pin": 3,
+            "tiles": [
+              "请问",
+              "洗手间",
+              "在哪儿"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "地铁站在哪儿？",
+            "py": "dìtiězhàn zài nǎr",
+            "de": "Wo ist die Metrostation?",
+            "tiles": [
+              "地铁站",
+              "在哪儿"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "这里",
+            "py": "zhèlǐ",
+            "de": "hier",
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "那里",
+            "py": "nàlǐ",
+            "de": "dort",
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "附近有厕所吗？",
+            "py": "fùjìn yǒu cèsuǒ ma",
+            "de": "Gibt es hier in der Nähe ein WC?",
+            "tiles": [
+              "附近",
+              "有",
+              "厕所",
+              "吗"
+            ],
+            "cat": "Unterwegs"
+          }
+        ]
+      },
+      {
+        "title": "Links oder rechts?",
+        "note": "Achte auf 左 und 右. Nach 往 hörst du die Richtung, nach 在 oft die Seite.",
+        "entries": [
+          {
+            "zh": "往左拐。",
+            "py": "wǎng zuǒ guǎi",
+            "de": "Links abbiegen.",
+            "tiles": [
+              "往",
+              "左",
+              "拐"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "往右拐。",
+            "py": "wǎng yòu guǎi",
+            "de": "Rechts abbiegen.",
+            "tiles": [
+              "往",
+              "右",
+              "拐"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "一直走。",
+            "py": "yìzhí zǒu",
+            "de": "Geradeaus gehen.",
+            "tiles": [
+              "一直",
+              "走"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "在左边。",
+            "py": "zài zuǒbian",
+            "de": "Auf der linken Seite.",
+            "tiles": [
+              "在",
+              "左边"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "在右边。",
+            "py": "zài yòubian",
+            "de": "Auf der rechten Seite.",
+            "tiles": [
+              "在",
+              "右边"
+            ],
+            "cat": "Unterwegs"
+          }
+        ]
+      },
+      {
+        "title": "Zu Fuß",
+        "note": "多远 fragt nach der Entfernung, 多久 nach der Dauer. Zeig auf der Karte, wo du hinwillst.",
+        "entries": [
+          {
+            "zh": "还有多远？",
+            "py": "hái yǒu duō yuǎn",
+            "de": "Wie weit ist es noch?",
+            "tiles": [
+              "还",
+              "有",
+              "多远"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "走路要多久？",
+            "py": "zǒulù yào duōjiǔ",
+            "de": "Wie lange dauert es zu Fuß?",
+            "tiles": [
+              "走路",
+              "要",
+              "多久"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "过马路。",
+            "py": "guò mǎlù",
+            "de": "Über die Straße gehen.",
+            "tiles": [
+              "过",
+              "马路"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "在对面。",
+            "py": "zài duìmiàn",
+            "de": "Das ist gegenüber.",
+            "tiles": [
+              "在",
+              "对面"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "请在地图上指一下。",
+            "py": "qǐng zài dìtú shang zhǐ yíxià",
+            "de": "Bitte zeig es mir auf der Karte.",
+            "tiles": [
+              "请",
+              "在地图上",
+              "指一下"
+            ],
+            "cat": "Unterwegs"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Taxi und DiDi",
+    "lessons": [
+      {
+        "title": "Das Ziel zeigen",
+        "note": "Öffne die Adresse in chinesischer Schrift und zeige sie zusammen mit dem Satz.",
+        "entries": [
+          {
+            "zh": "请送我去这家酒店。",
+            "py": "qǐng sòng wǒ qù zhè jiā jiǔdiàn",
+            "de": "Bitte zu diesem Hotel.",
+            "pin": 4,
+            "tiles": [
+              "请",
+              "送我",
+              "去",
+              "这家酒店"
+            ],
+            "cat": "Taxi"
+          },
+          {
+            "zh": "请去这个地址。",
+            "py": "qǐng qù zhège dìzhǐ",
+            "de": "Bitte zu dieser Adresse.",
+            "tiles": [
+              "请",
+              "去",
+              "这个地址"
+            ],
+            "cat": "Taxi"
+          },
+          {
+            "zh": "请去机场。",
+            "py": "qǐng qù jīchǎng",
+            "de": "Bitte zum Flughafen.",
+            "tiles": [
+              "请",
+              "去",
+              "机场"
+            ],
+            "cat": "Taxi"
+          },
+          {
+            "zh": "请去火车站。",
+            "py": "qǐng qù huǒchēzhàn",
+            "de": "Bitte zum Bahnhof.",
+            "tiles": [
+              "请",
+              "去",
+              "火车站"
+            ],
+            "cat": "Taxi"
+          },
+          {
+            "zh": "请去市中心。",
+            "py": "qǐng qù shìzhōngxīn",
+            "de": "Bitte ins Stadtzentrum.",
+            "tiles": [
+              "请",
+              "去",
+              "市中心"
+            ],
+            "cat": "Taxi"
+          }
+        ]
+      },
+      {
+        "title": "Am Abholort",
+        "note": "滴滴 ist der chinesische Name von DiDi. 核对 bedeutet abgleichen.",
+        "entries": [
+          {
+            "zh": "您是滴滴司机吗？",
+            "py": "nín shì Dīdī sījī ma",
+            "de": "Sind Sie der DiDi-Fahrer?",
+            "tiles": [
+              "您",
+              "是",
+              "滴滴司机",
+              "吗"
+            ],
+            "cat": "Taxi"
+          },
+          {
+            "zh": "我在门口。",
+            "py": "wǒ zài ménkǒu",
+            "de": "Ich bin am Eingang.",
+            "tiles": [
+              "我",
+              "在",
+              "门口"
+            ],
+            "cat": "Taxi"
+          },
+          {
+            "zh": "您在哪儿？",
+            "py": "nín zài nǎr",
+            "de": "Wo sind Sie?",
+            "tiles": [
+              "您",
+              "在哪儿"
+            ],
+            "cat": "Taxi"
+          },
+          {
+            "zh": "请等一下。",
+            "py": "qǐng děng yíxià",
+            "de": "Bitte kurz warten.",
+            "tiles": [
+              "请",
+              "等",
+              "一下"
+            ],
+            "cat": "Taxi"
+          },
+          {
+            "zh": "我想核对车牌号。",
+            "py": "wǒ xiǎng héduì chēpáihào",
+            "de": "Ich möchte das Kennzeichen abgleichen.",
+            "tiles": [
+              "我",
+              "想",
+              "核对",
+              "车牌号"
+            ],
+            "cat": "Taxi"
+          }
+        ]
+      },
+      {
+        "title": "Während der Fahrt",
+        "note": "师傅 ist eine übliche Anrede für den Fahrer. Hier kannst du auch einfach mit 请 beginnen.",
+        "entries": [
+          {
+            "zh": "要多久？",
+            "py": "yào duōjiǔ",
+            "de": "Wie lange dauert es?",
+            "tiles": [
+              "要",
+              "多久"
+            ],
+            "cat": "Taxi"
+          },
+          {
+            "zh": "现在堵车吗？",
+            "py": "xiànzài dǔchē ma",
+            "de": "Gibt es gerade Stau?",
+            "tiles": [
+              "现在",
+              "堵车",
+              "吗"
+            ],
+            "cat": "Taxi"
+          },
+          {
+            "zh": "请开慢一点。",
+            "py": "qǐng kāi màn yìdiǎn",
+            "de": "Bitte fahr langsamer.",
+            "tiles": [
+              "请",
+              "开",
+              "慢一点"
+            ],
+            "cat": "Taxi"
+          },
+          {
+            "zh": "请在这里停车。",
+            "py": "qǐng zài zhèlǐ tíngchē",
+            "de": "Bitte hier anhalten.",
+            "tiles": [
+              "请",
+              "在这里",
+              "停车"
+            ],
+            "cat": "Taxi"
+          },
+          {
+            "zh": "我们到了吗？",
+            "py": "wǒmen dào le ma",
+            "de": "Sind wir da?",
+            "tiles": [
+              "我们",
+              "到",
+              "了",
+              "吗"
+            ],
+            "cat": "Taxi"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Metro und Zug",
+    "lessons": [
+      {
+        "title": "Tickets und Linien",
+        "note": "号线 steht nach der Liniennummer. 几 ersetzt beim Fragen die Zahl.",
+        "entries": [
+          {
+            "zh": "车票",
+            "py": "chēpiào",
+            "de": "Fahrkarte",
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "我要两张票。",
+            "py": "wǒ yào liǎng zhāng piào",
+            "de": "Zwei Tickets, bitte.",
+            "tiles": [
+              "我",
+              "要",
+              "两张",
+              "票"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "坐几号线？",
+            "py": "zuò jǐ hào xiàn",
+            "de": "Welche Linie nehme ich?",
+            "tiles": [
+              "坐",
+              "几号线"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "二号线",
+            "py": "èr hào xiàn",
+            "de": "Linie 2",
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "在哪儿换乘？",
+            "py": "zài nǎr huànchéng",
+            "de": "Wo muss ich umsteigen?",
+            "tiles": [
+              "在哪儿",
+              "换乘"
+            ],
+            "cat": "Unterwegs"
+          }
+        ]
+      },
+      {
+        "title": "Am Bahnhof",
+        "note": "Im Bahnhof findest du 站台 für den Bahnsteig und 检票口 für den Zugang mit Fahrkartenkontrolle.",
+        "entries": [
+          {
+            "zh": "高铁",
+            "py": "gāotiě",
+            "de": "Hochgeschwindigkeitszug",
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "在几号站台？",
+            "py": "zài jǐ hào zhàntái",
+            "de": "An welchem Gleis?",
+            "tiles": [
+              "在",
+              "几号站台"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "检票口在哪儿？",
+            "py": "jiǎnpiàokǒu zài nǎr",
+            "de": "Wo ist die Ticketkontrolle?",
+            "tiles": [
+              "检票口",
+              "在哪儿"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "从哪个出口出去？",
+            "py": "cóng nǎge chūkǒu chūqu",
+            "de": "Welchen Ausgang nehme ich?",
+            "tiles": [
+              "从",
+              "哪个出口",
+              "出去"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "下一站是哪儿？",
+            "py": "xià yí zhàn shì nǎr",
+            "de": "Was ist die nächste Station?",
+            "tiles": [
+              "下一站",
+              "是",
+              "哪儿"
+            ],
+            "cat": "Unterwegs"
+          }
+        ]
+      },
+      {
+        "title": "Im Zug",
+        "note": "车厢 ist der Wagen. Auf dem Ticket folgt auf die Wagennummer oft ein 座 für den Sitz.",
+        "entries": [
+          {
+            "zh": "车厢",
+            "py": "chēxiāng",
+            "de": "Wagen",
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "座位",
+            "py": "zuòwèi",
+            "de": "Sitzplatz",
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "八号车厢在哪儿？",
+            "py": "bā hào chēxiāng zài nǎr",
+            "de": "Wo ist Wagen acht?",
+            "tiles": [
+              "八号车厢",
+              "在哪儿"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "这是我的座位吗？",
+            "py": "zhè shì wǒ de zuòwèi ma",
+            "de": "Ist das mein Platz?",
+            "tiles": [
+              "这是",
+              "我的",
+              "座位",
+              "吗"
+            ],
+            "cat": "Unterwegs"
+          },
+          {
+            "zh": "这趟车到北京吗？",
+            "py": "zhè tàng chē dào Běijīng ma",
+            "de": "Fährt dieser Zug nach Peking?",
+            "tiles": [
+              "这趟车",
+              "到",
+              "北京",
+              "吗"
+            ],
+            "cat": "Unterwegs"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Hotel",
+    "lessons": [
+      {
+        "title": "An der Rezeption",
+        "note": "入住 hörst du beim Einchecken. 用…订的 sagt, unter welchem Namen du gebucht hast.",
+        "entries": [
+          {
+            "zh": "我有预订。",
+            "py": "wǒ yǒu yùdìng",
+            "de": "Ich habe reserviert.",
+            "tiles": [
+              "我",
+              "有",
+              "预订"
+            ],
+            "cat": "Hotel"
+          },
+          {
+            "zh": "我想办理入住。",
+            "py": "wǒ xiǎng bànlǐ rùzhù",
+            "de": "Ich möchte einchecken.",
+            "tiles": [
+              "我",
+              "想",
+              "办理",
+              "入住"
+            ],
+            "cat": "Hotel"
+          },
+          {
+            "zh": "这是我的护照。",
+            "py": "zhè shì wǒ de hùzhào",
+            "de": "Hier ist mein Reisepass.",
+            "tiles": [
+              "这是",
+              "我的",
+              "护照"
+            ],
+            "cat": "Hotel"
+          },
+          {
+            "zh": "是用这个名字订的。",
+            "py": "shì yòng zhège míngzi dìng de",
+            "de": "Ich habe unter diesem Namen gebucht.",
+            "tiles": [
+              "是",
+              "用",
+              "这个名字",
+              "订的"
+            ],
+            "cat": "Hotel"
+          },
+          {
+            "zh": "请给我两张房卡。",
+            "py": "qǐng gěi wǒ liǎng zhāng fángkǎ",
+            "de": "Bitte zwei Zimmerkarten.",
+            "tiles": [
+              "请",
+              "给我",
+              "两张",
+              "房卡"
+            ],
+            "cat": "Hotel"
+          }
+        ]
+      },
+      {
+        "title": "Im Hotel",
+        "note": "几点 fragt nach der Uhrzeit. Mit 在几楼 fragst du nach der Etage.",
+        "entries": [
+          {
+            "zh": "无线网密码是多少？",
+            "py": "wúxiànwǎng mìmǎ shì duōshao",
+            "de": "Wie lautet das WLAN-Passwort?",
+            "tiles": [
+              "无线网",
+              "密码",
+              "是",
+              "多少"
+            ],
+            "cat": "Hotel"
+          },
+          {
+            "zh": "早餐几点开始？",
+            "py": "zǎocān jǐ diǎn kāishǐ",
+            "de": "Wann beginnt das Frühstück?",
+            "tiles": [
+              "早餐",
+              "几点",
+              "开始"
+            ],
+            "cat": "Hotel"
+          },
+          {
+            "zh": "餐厅在几楼？",
+            "py": "cāntīng zài jǐ lóu",
+            "de": "In welcher Etage ist das Restaurant?",
+            "tiles": [
+              "餐厅",
+              "在",
+              "几楼"
+            ],
+            "cat": "Hotel"
+          },
+          {
+            "zh": "电梯在哪儿？",
+            "py": "diàntī zài nǎr",
+            "de": "Wo ist der Aufzug?",
+            "tiles": [
+              "电梯",
+              "在哪儿"
+            ],
+            "cat": "Hotel"
+          },
+          {
+            "zh": "房卡用不了。",
+            "py": "fángkǎ yòng bu liǎo",
+            "de": "Die Zimmerkarte funktioniert nicht.",
+            "tiles": [
+              "房卡",
+              "用不了"
+            ],
+            "cat": "Hotel"
+          }
+        ]
+      },
+      {
+        "title": "Abreise",
+        "note": "寄存 bedeutet zur Aufbewahrung abgeben. 取 bedeutet abholen.",
+        "entries": [
+          {
+            "zh": "几点退房？",
+            "py": "jǐ diǎn tuìfáng",
+            "de": "Wann ist Check-out?",
+            "tiles": [
+              "几点",
+              "退房"
+            ],
+            "cat": "Hotel"
+          },
+          {
+            "zh": "我要退房。",
+            "py": "wǒ yào tuìfáng",
+            "de": "Ich möchte auschecken.",
+            "tiles": [
+              "我",
+              "要",
+              "退房"
+            ],
+            "cat": "Hotel"
+          },
+          {
+            "zh": "可以寄存行李吗？",
+            "py": "kěyǐ jìcún xíngli ma",
+            "de": "Kann ich Gepäck abgeben?",
+            "tiles": [
+              "可以",
+              "寄存",
+              "行李",
+              "吗"
+            ],
+            "cat": "Hotel"
+          },
+          {
+            "zh": "我来取行李。",
+            "py": "wǒ lái qǔ xíngli",
+            "de": "Ich möchte mein Gepäck abholen.",
+            "tiles": [
+              "我",
+              "来",
+              "取",
+              "行李"
+            ],
+            "cat": "Hotel"
+          },
+          {
+            "zh": "能帮我叫辆车吗？",
+            "py": "néng bāng wǒ jiào liàng chē ma",
+            "de": "Kannst du mir ein Taxi rufen?",
+            "tiles": [
+              "能",
+              "帮我",
+              "叫辆车",
+              "吗"
+            ],
+            "cat": "Hotel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Einkaufen",
+    "lessons": [
+      {
+        "title": "Im Geschäft",
+        "note": "看看 bedeutet hier kurz schauen. Durch die Wiederholung klingt das zweite 看 leicht und kurz.",
+        "entries": [
+          {
+            "zh": "我随便看看。",
+            "py": "wǒ suíbiàn kànkan",
+            "de": "Ich schaue nur.",
+            "tiles": [
+              "我",
+              "随便",
+              "看看"
+            ],
+            "cat": "Einkaufen"
+          },
+          {
+            "zh": "可以试穿吗？",
+            "py": "kěyǐ shìchuān ma",
+            "de": "Kann ich das anprobieren?",
+            "tiles": [
+              "可以",
+              "试穿",
+              "吗"
+            ],
+            "cat": "Einkaufen"
+          },
+          {
+            "zh": "试衣间在哪儿？",
+            "py": "shìyījiān zài nǎr",
+            "de": "Wo ist die Umkleide?",
+            "tiles": [
+              "试衣间",
+              "在哪儿"
+            ],
+            "cat": "Einkaufen"
+          },
+          {
+            "zh": "有别的尺码吗？",
+            "py": "yǒu bié de chǐmǎ ma",
+            "de": "Gibt es eine andere Größe?",
+            "tiles": [
+              "有",
+              "别的",
+              "尺码",
+              "吗"
+            ],
+            "cat": "Einkaufen"
+          },
+          {
+            "zh": "有别的颜色吗？",
+            "py": "yǒu bié de yánsè ma",
+            "de": "Gibt es eine andere Farbe?",
+            "tiles": [
+              "有",
+              "别的",
+              "颜色",
+              "吗"
+            ],
+            "cat": "Einkaufen"
+          }
+        ]
+      },
+      {
+        "title": "Die richtige Größe",
+        "note": "码 ist hier die Kleidergröße. Mit 大一码 fragst du nach genau einer Größe mehr.",
+        "entries": [
+          {
+            "zh": "有大一码的吗？",
+            "py": "yǒu dà yì mǎ de ma",
+            "de": "Gibt es das eine Nummer größer?",
+            "tiles": [
+              "有",
+              "大一码",
+              "的",
+              "吗"
+            ],
+            "cat": "Einkaufen"
+          },
+          {
+            "zh": "有小一码的吗？",
+            "py": "yǒu xiǎo yì mǎ de ma",
+            "de": "Gibt es das eine Nummer kleiner?",
+            "tiles": [
+              "有",
+              "小一码",
+              "的",
+              "吗"
+            ],
+            "cat": "Einkaufen"
+          },
+          {
+            "zh": "太小了。",
+            "py": "tài xiǎo le",
+            "de": "Das ist zu klein.",
+            "tiles": [
+              "太",
+              "小",
+              "了"
+            ],
+            "cat": "Einkaufen"
+          },
+          {
+            "zh": "太大了。",
+            "py": "tài dà le",
+            "de": "Das ist zu groß.",
+            "tiles": [
+              "太",
+              "大",
+              "了"
+            ],
+            "cat": "Einkaufen"
+          },
+          {
+            "zh": "很合适。",
+            "py": "hěn héshì",
+            "de": "Das passt gut.",
+            "tiles": [
+              "很",
+              "合适"
+            ],
+            "cat": "Einkaufen"
+          }
+        ]
+      },
+      {
+        "title": "Das nehme ich",
+        "note": "就 betont hier deine Entscheidung für genau diesen Artikel.",
+        "entries": [
+          {
+            "zh": "我就要这个。",
+            "py": "wǒ jiù yào zhège",
+            "de": "Ich nehme das.",
+            "tiles": [
+              "我",
+              "就要",
+              "这个"
+            ],
+            "cat": "Einkaufen"
+          },
+          {
+            "zh": "有新的吗？",
+            "py": "yǒu xīn de ma",
+            "de": "Gibt es ein neues Exemplar?",
+            "tiles": [
+              "有",
+              "新的",
+              "吗"
+            ],
+            "cat": "Einkaufen"
+          },
+          {
+            "zh": "请给我一个袋子。",
+            "py": "qǐng gěi wǒ yí ge dàizi",
+            "de": "Eine Tüte, bitte.",
+            "tiles": [
+              "请",
+              "给我",
+              "一个",
+              "袋子"
+            ],
+            "cat": "Einkaufen"
+          },
+          {
+            "zh": "不要袋子。",
+            "py": "bú yào dàizi",
+            "de": "Keine Tüte, bitte.",
+            "tiles": [
+              "不要",
+              "袋子"
+            ],
+            "cat": "Einkaufen"
+          },
+          {
+            "zh": "能给我小票吗？",
+            "py": "néng gěi wǒ xiǎopiào ma",
+            "de": "Kann ich den Kassenbon haben?",
+            "tiles": [
+              "能",
+              "给我",
+              "小票",
+              "吗"
+            ],
+            "cat": "Einkaufen"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Schilder lesen",
+    "lessons": [
+      {
+        "title": "Durch die Tür",
+        "note": "Achte auf 入 für hinein und 出 für hinaus. Erkenne die Zeichen direkt am Schild.",
+        "entries": [
+          {
+            "zh": "入口",
+            "py": "rùkǒu",
+            "de": "Eingang"
+          },
+          {
+            "zh": "出口",
+            "py": "chūkǒu",
+            "de": "Ausgang"
+          },
+          {
+            "zh": "推",
+            "py": "tuī",
+            "de": "Drücken"
+          },
+          {
+            "zh": "拉",
+            "py": "lā",
+            "de": "Ziehen"
+          },
+          {
+            "zh": "禁止",
+            "py": "jìnzhǐ",
+            "de": "Verboten"
+          }
+        ]
+      },
+      {
+        "title": "Im Gebäude",
+        "note": "Suche nach 洗手间 und dann nach 男 oder 女. Die Zeichen können auch allein auf der Tür stehen.",
+        "entries": [
+          {
+            "zh": "洗手间",
+            "py": "xǐshǒujiān",
+            "de": "Toilette"
+          },
+          {
+            "zh": "男",
+            "py": "nán",
+            "de": "Herren"
+          },
+          {
+            "zh": "女",
+            "py": "nǚ",
+            "de": "Damen"
+          },
+          {
+            "zh": "无障碍卫生间",
+            "py": "wú zhàng'ài wèishēngjiān",
+            "de": "Barrierefreies WC"
+          },
+          {
+            "zh": "楼梯",
+            "py": "lóutī",
+            "de": "Treppe"
+          }
+        ]
+      },
+      {
+        "title": "In der Stadt",
+        "note": "中 zeigt hier an, dass etwas gerade stattfindet. 营业中 bedeutet also, dass der Laden geöffnet ist.",
+        "entries": [
+          {
+            "zh": "地铁",
+            "py": "dìtiě",
+            "de": "Metro"
+          },
+          {
+            "zh": "收银台",
+            "py": "shōuyíntái",
+            "de": "Kasse"
+          },
+          {
+            "zh": "营业中",
+            "py": "yíngyè zhōng",
+            "de": "Geöffnet"
+          },
+          {
+            "zh": "休息中",
+            "py": "xiūxi zhōng",
+            "de": "Gerade Pause"
+          },
+          {
+            "zh": "售票处",
+            "py": "shòupiàochù",
+            "de": "Ticketverkauf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Notfall",
+    "lessons": [
+      {
+        "title": "Hilfe holen",
+        "note": "Zeig bei Bedarf den Satz in „Zeigen“. 医院 ist das Krankenhaus und 药店 die Apotheke.",
+        "entries": [
+          {
+            "zh": "救命！",
+            "py": "jiùmìng",
+            "de": "Hilfe!",
+            "cat": "Notfall"
+          },
+          {
+            "zh": "我生病了。",
+            "py": "wǒ shēngbìng le",
+            "de": "Ich bin krank.",
+            "tiles": [
+              "我",
+              "生病",
+              "了"
+            ],
+            "cat": "Notfall"
+          },
+          {
+            "zh": "附近有药店吗？",
+            "py": "fùjìn yǒu yàodiàn ma",
+            "de": "Ist eine Apotheke in der Nähe?",
+            "tiles": [
+              "附近",
+              "有",
+              "药店",
+              "吗"
+            ],
+            "cat": "Notfall"
+          },
+          {
+            "zh": "请送我去医院。",
+            "py": "qǐng sòng wǒ qù yīyuàn",
+            "de": "Bitte bring mich ins Krankenhaus.",
+            "tiles": [
+              "请",
+              "送我",
+              "去",
+              "医院"
+            ],
+            "cat": "Notfall"
+          },
+          {
+            "zh": "这里疼。",
+            "py": "zhèlǐ téng",
+            "de": "Hier tut es weh.",
+            "tip": "Zeig auf die Stelle.",
+            "tiles": [
+              "这里",
+              "疼"
+            ],
+            "cat": "Notfall"
+          }
+        ]
+      },
+      {
+        "title": "Verloren und vermisst",
+        "note": "不见了 bedeutet, dass etwas verschwunden ist. Wenn du dich verlaufen hast, kannst du die Hoteladresse zeigen.",
+        "entries": [
+          {
+            "zh": "我迷路了。",
+            "py": "wǒ mílù le",
+            "de": "Ich habe mich verlaufen.",
+            "tiles": [
+              "我",
+              "迷路",
+              "了"
+            ],
+            "cat": "Notfall"
+          },
+          {
+            "zh": "我的手机不见了。",
+            "py": "wǒ de shǒujī bú jiàn le",
+            "de": "Mein Handy ist weg.",
+            "tiles": [
+              "我的",
+              "手机",
+              "不见了"
+            ],
+            "cat": "Notfall"
+          },
+          {
+            "zh": "我的护照丢了。",
+            "py": "wǒ de hùzhào diū le",
+            "de": "Ich habe meinen Pass verloren.",
+            "tiles": [
+              "我的",
+              "护照",
+              "丢了"
+            ],
+            "cat": "Notfall"
+          },
+          {
+            "zh": "请帮帮我。",
+            "py": "qǐng bāngbang wǒ",
+            "de": "Bitte hilf mir.",
+            "tiles": [
+              "请",
+              "帮帮",
+              "我"
+            ],
+            "cat": "Notfall"
+          },
+          {
+            "zh": "派出所在哪儿？",
+            "py": "pàichūsuǒ zài nǎr",
+            "de": "Wo ist die Polizeiwache?",
+            "tiles": [
+              "派出所",
+              "在哪儿"
+            ],
+            "cat": "Notfall"
+          }
+        ]
+      },
+      {
+        "title": "Notruf in China",
+        "note": "Auf dem chinesischen Festland erreichst du unter 110 die Polizei, unter 120 den Rettungsdienst und unter 119 die Feuerwehr. Am Telefon sagt man für die Ziffer 1 oft yāo.",
+        "entries": [
+          {
+            "zh": "请帮我打110。",
+            "py": "qǐng bāng wǒ dǎ yāo yāo líng",
+            "de": "Bitte ruf die Polizei (110).",
+            "tiles": [
+              "请",
+              "帮我",
+              "打110"
+            ],
+            "cat": "Notfall"
+          },
+          {
+            "zh": "请帮我打120。",
+            "py": "qǐng bāng wǒ dǎ yāo èr líng",
+            "de": "Bitte ruf den Rettungsdienst (120).",
+            "tiles": [
+              "请",
+              "帮我",
+              "打120"
+            ],
+            "cat": "Notfall"
+          },
+          {
+            "zh": "请帮我打119。",
+            "py": "qǐng bāng wǒ dǎ yāo yāo jiǔ",
+            "de": "Bitte ruf die Feuerwehr (119).",
+            "tiles": [
+              "请",
+              "帮我",
+              "打119"
+            ],
+            "cat": "Notfall"
+          },
+          {
+            "zh": "着火了！",
+            "py": "zháohuǒ le",
+            "de": "Es brennt!",
+            "cat": "Notfall"
+          },
+          {
+            "zh": "请叫救护车！",
+            "py": "qǐng jiào jiùhùchē",
+            "de": "Bitte einen Krankenwagen rufen!",
+            "tiles": [
+              "请",
+              "叫",
+              "救护车"
+            ],
+            "cat": "Notfall"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Small Talk",
+    "lessons": [
+      {
+        "title": "Sich vorstellen",
+        "note": "叫 steht vor dem Namen. Nach 我叫 kannst du einfach deinen Vornamen einsetzen.",
+        "entries": [
+          {
+            "zh": "你叫什么名字？",
+            "py": "nǐ jiào shénme míngzi",
+            "de": "Wie heißt du?",
+            "tiles": [
+              "你",
+              "叫",
+              "什么",
+              "名字"
+            ],
+            "cat": "Small Talk"
+          },
+          {
+            "zh": "我叫大卫。",
+            "py": "wǒ jiào Dàwèi",
+            "de": "Ich heiße David.",
+            "tiles": [
+              "我",
+              "叫",
+              "大卫"
+            ],
+            "cat": "Small Talk"
+          },
+          {
+            "zh": "你从哪儿来？",
+            "py": "nǐ cóng nǎr lái",
+            "de": "Woher kommst du?",
+            "tiles": [
+              "你",
+              "从",
+              "哪儿",
+              "来"
+            ],
+            "cat": "Small Talk"
+          },
+          {
+            "zh": "我来自德国。",
+            "py": "wǒ láizì Déguó",
+            "de": "Ich komme aus Deutschland.",
+            "tiles": [
+              "我",
+              "来自",
+              "德国"
+            ],
+            "cat": "Small Talk"
+          },
+          {
+            "zh": "很高兴认识你。",
+            "py": "hěn gāoxìng rènshi nǐ",
+            "de": "Schön, dich kennenzulernen.",
+            "tiles": [
+              "很高兴",
+              "认识",
+              "你"
+            ],
+            "cat": "Small Talk"
+          }
+        ]
+      },
+      {
+        "title": "Gemeinsam unterwegs",
+        "note": "女朋友 bezeichnet die Partnerin. Für eine Freundin im Freundeskreis reicht 朋友.",
+        "entries": [
+          {
+            "zh": "这是我的女朋友。",
+            "py": "zhè shì wǒ de nǚpéngyou",
+            "de": "Das ist meine Freundin.",
+            "tiles": [
+              "这是",
+              "我的",
+              "女朋友"
+            ],
+            "cat": "Small Talk"
+          },
+          {
+            "zh": "我们来度假。",
+            "py": "wǒmen lái dùjià",
+            "de": "Wir machen Urlaub.",
+            "tiles": [
+              "我们",
+              "来",
+              "度假"
+            ],
+            "cat": "Small Talk"
+          },
+          {
+            "zh": "中国真美！",
+            "py": "Zhōngguó zhēn měi",
+            "de": "China ist sehr schön!",
+            "tiles": [
+              "中国",
+              "真",
+              "美"
+            ],
+            "cat": "Small Talk"
+          },
+          {
+            "zh": "我们刚到上海。",
+            "py": "wǒmen gāng dào Shànghǎi",
+            "de": "Wir sind gerade in Shanghai angekommen.",
+            "tiles": [
+              "我们",
+              "刚到",
+              "上海"
+            ],
+            "cat": "Small Talk"
+          },
+          {
+            "zh": "我们要去重庆和成都。",
+            "py": "wǒmen yào qù Chóngqìng hé Chéngdū",
+            "de": "Wir fahren nach Chongqing und Chengdu.",
+            "tiles": [
+              "我们",
+              "要去",
+              "重庆",
+              "和",
+              "成都"
+            ],
+            "cat": "Small Talk"
+          }
+        ]
+      },
+      {
+        "title": "Ein Foto, bitte",
+        "note": "张 ist das Zählwort für Fotos. Mit 合影 fragst du, ob ihr zusammen auf ein Bild könnt.",
+        "entries": [
+          {
+            "zh": "能帮我们拍张照吗？",
+            "py": "néng bāng wǒmen pāi zhāng zhào ma",
+            "de": "Ein Foto von uns, bitte?",
+            "tiles": [
+              "能",
+              "帮我们",
+              "拍张照",
+              "吗"
+            ],
+            "cat": "Small Talk"
+          },
+          {
+            "zh": "这里可以拍照吗？",
+            "py": "zhèlǐ kěyǐ pāizhào ma",
+            "de": "Darf man hier fotografieren?",
+            "tiles": [
+              "这里",
+              "可以",
+              "拍照",
+              "吗"
+            ],
+            "cat": "Small Talk"
+          },
+          {
+            "zh": "可以一起合影吗？",
+            "py": "kěyǐ yìqǐ héyǐng ma",
+            "de": "Können wir ein gemeinsames Foto machen?",
+            "tiles": [
+              "可以",
+              "一起",
+              "合影",
+              "吗"
+            ],
+            "cat": "Small Talk"
+          },
+          {
+            "zh": "请再拍一张。",
+            "py": "qǐng zài pāi yì zhāng",
+            "de": "Bitte noch ein Foto.",
+            "tiles": [
+              "请",
+              "再拍",
+              "一张"
+            ],
+            "cat": "Small Talk"
+          },
+          {
+            "zh": "太谢谢你了！",
+            "py": "tài xièxie nǐ le",
+            "de": "Vielen Dank!",
+            "tiles": [
+              "太",
+              "谢谢",
+              "你",
+              "了"
+            ],
+            "cat": "Small Talk"
+          }
+        ]
+      }
+    ]
+  }
+]
